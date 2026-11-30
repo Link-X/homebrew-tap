@@ -1,6 +1,6 @@
 cask "digitallife" do
-  version "1.16.1"
-  sha256 "372ad17b9dc6cfe8ea9f8f7215567cde0eb95c2ac0ed9c86dd477db371dd9d5d"
+  version "1.17.0"
+  sha256 "fd2d46cf989691dc490cbba1e1a6f8ed6dcd09f61b75807024aea8c5660c841c"
 
   url "https://github.com/Link-X/digitallife-releases/releases/download/v#{version}/DigitalLife-#{version}.dmg"
   name "DigitalLife"
